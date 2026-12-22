@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+!.env.example
+env.local
+
+# Build outputs and release files
+node_modules/
+dist/
+*.apk
+*.aab
+*.ipa
+
+# Documents
+*.pdf
+
+# OS / editor
+.DS_Store
+.idea/
